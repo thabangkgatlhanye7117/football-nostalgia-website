@@ -8,7 +8,7 @@ export const site = {
   // WhatsApp number in international format, no + or spaces.
   // NOTE: the old site used 27676599565 (menu, footer, about) and 27603592072 (shop buttons).
   // Pick the one orders should go to.
-  whatsapp: '27676599565',
+  whatsapp: '27603592072',
 
   instagram: 'https://www.instagram.com/football_nostalgia_2025?igsh=MXI3d3R6cmNoNDdjcA==',
   email: 'footballnostalgia25@gmail.com',
