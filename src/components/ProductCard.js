@@ -20,7 +20,7 @@ export default function ProductCard({ product, priority = false }) {
         </div>
         <div className="card-info">
           <h3>{product.name}</h3>
-          <p className="card-meta">Size: {product.size}</p>
+          <p className="card-meta">{product.size ? `Size: ${product.size}` : product.season}</p>
           <p className="price">{formatPrice(product.price)}</p>
         </div>
       </Link>

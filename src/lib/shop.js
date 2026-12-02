@@ -4,6 +4,7 @@ import { site, whatsappLink } from '@/data/site';
 export const slugify = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 export function formatPrice(n) {
+  if (n == null) return 'Price on request';
   const [whole, cents] = n.toFixed(2).split('.');
   const spaced = whole.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   return `R${spaced}${cents === '00' ? '' : '.' + cents}`;
@@ -15,8 +16,9 @@ export function shirtUrl(product) {
 
 // The WhatsApp message names the exact shirt, so you never have to ask which one.
 export function buyLink(product) {
+  const sizePart = product.size ? ` (${product.size})` : '';
   const text = product.available
-    ? `Hi! I'm interested in the ${product.name} (${product.size}). ${shirtUrl(product)}`
+    ? `Hi! I'm interested in the ${product.name}${sizePart}. ${shirtUrl(product)}`
     : `Hi! I saw the ${product.name} is sold. Do you have anything similar? ${shirtUrl(product)}`;
   return whatsappLink(text);
 }

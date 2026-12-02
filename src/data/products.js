@@ -442,6 +442,302 @@ export const products = [
       'England reached the semi-finals in Italy, losing to West Germany on penalties.',
     ],
   },
+
+  // ───── Batch 2: 17 shirts. Price and size still to fill in ─────
+
+  {
+    slug: 'man-united-umbro-9800-beckham',
+    name: 'Man United x Umbro 98/00 Beckham 7',
+    club: 'Manchester United',
+    brand: 'Umbro',
+    season: '1998/00',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/man-united-umbro-9800-beckham-front.webp', '/shirts/man-united-umbro-9800-beckham-back.webp'],
+    story: [
+      'Manchester United’s long-sleeved Umbro home shirt with Sharp across the chest, printed Beckham 7 on the back.',
+      'This is the shirt of 1998/99, when United won the Premier League, the FA Cup and the Champions League, completing the Treble with two stoppage-time goals against Bayern Munich in Barcelona.',
+    ],
+  },
+
+  {
+    // CHECK: Sellers list this black Nike shirt as the 2003/05 away, but some call it the third. Confirm the kit and season from the tag.
+    slug: 'man-united-nike-0305-ronaldo',
+    name: 'Man United x Nike 03/05 Ronaldo 7',
+    club: 'Manchester United',
+    brand: 'Nike',
+    season: '2003/05',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/man-united-nike-0305-ronaldo-front.webp', '/shirts/man-united-nike-0305-ronaldo-back.webp'],
+    story: [
+      'Manchester United’s black Nike long-sleeved shirt with Vodafone across the chest, printed Ronaldo 7 on the back.',
+      'Cristiano Ronaldo joined from Sporting in 2003 and took the number 7. United won the FA Cup in 2004, beating Millwall 3–0 in the final.',
+    ],
+  },
+
+  {
+    // CHECK: Sellers list this black shirt as the 2008/09 third (some say away). Confirm from the tag.
+    slug: 'ac-milan-adidas-0809-beckham',
+    name: 'AC Milan x Adidas 08/09 Beckham 32',
+    club: 'AC Milan',
+    brand: 'Adidas',
+    season: '2008/09',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/ac-milan-adidas-0809-beckham-front.webp', '/shirts/ac-milan-adidas-0809-beckham-back.webp'],
+    story: [
+      'AC Milan’s black Adidas long-sleeved shirt with red stripes down the sleeves and bwin across the chest, printed Beckham 32 on the back, with the Champions League and Respect badges on the sleeves.',
+      'David Beckham joined Milan on loan from LA Galaxy in January 2009 and wore the number 32.',
+    ],
+  },
+
+  {
+    // CHECK: Small Netherlands and Brazil flags are printed on the chest of the front photo (looks like match details). Confirm what they are.
+    slug: 'netherlands-nike-2010-sneijder',
+    name: 'Netherlands x Nike 2010 Sneijder 10',
+    club: 'Netherlands',
+    brand: 'Nike',
+    season: '2010',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/netherlands-nike-2010-sneijder-front.webp', '/shirts/netherlands-nike-2010-sneijder-back.webp'],
+    story: [
+      'The Netherlands’ orange Nike shirt from the 2010 World Cup in South Africa, printed Sneijder 10 on the back, with the tournament badge on the sleeve.',
+      'The Dutch reached the final in Johannesburg and lost 1–0 to Spain after extra time. On the way they beat Brazil 2–1 in the quarter-final, with Wesley Sneijder scoring the winner.',
+    ],
+  },
+
+  {
+    slug: 'man-united-nike-0204-beckham',
+    name: 'Man United x Nike 02/04 Beckham 7',
+    club: 'Manchester United',
+    brand: 'Nike',
+    season: '2002/04',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/man-united-nike-0204-beckham-front.webp'],
+    story: [
+      'Manchester United’s red Nike long-sleeved home shirt with the black waistband, printed Beckham 7 on the back.',
+      'David Beckham left for Real Madrid in the summer of 2003, so a shirt with his name comes from his last season at Old Trafford, 2002/03, when United won the Premier League.',
+    ],
+  },
+
+  {
+    slug: 'france-adidas-1998-henry',
+    name: 'France x Adidas 98 Henry 12',
+    club: 'France',
+    brand: 'Adidas',
+    season: '1998',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/france-adidas-1998-henry-front.webp'],
+    story: [
+      'France’s blue Adidas home shirt from the 1998 World Cup, long-sleeved and printed Henry 12 on the back.',
+      'France won the tournament at home, beating Brazil 3–0 in the final in Paris. Thierry Henry, then 20, scored three goals along the way.',
+    ],
+  },
+
+  {
+    // CHECK: A second Germany front photo (with a tag) was in the batch and left out. Tell me if it is a separate shirt.
+    slug: 'germany-adidas-2008-ballack',
+    name: 'Germany x Adidas 08 Ballack 13',
+    club: 'Germany',
+    brand: 'Adidas',
+    season: '2008',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/germany-adidas-2008-ballack-front.webp', '/shirts/germany-adidas-2008-ballack-back.webp'],
+    story: [
+      'Germany’s white Adidas home shirt from Euro 2008, with the number 13 on the chest band and Ballack 13 on the back.',
+      'Michael Ballack captained Germany to the final in Vienna, where they lost 1–0 to Spain.',
+    ],
+  },
+
+  {
+    slug: 'juventus-nike-0910-del-piero',
+    name: 'Juventus x Nike 09/10 Away Del Piero 10',
+    club: 'Juventus',
+    brand: 'Nike',
+    season: '2009/10',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/juventus-nike-0910-del-piero-front.webp', '/shirts/juventus-nike-0910-del-piero-back.webp'],
+    story: [
+      'Juventus’s grey Nike away shirt with a black diagonal sash and New Holland on the chest, printed Del Piero 10 on the back.',
+      'Alessandro Del Piero played for Juventus from 1993 to 2012 and stayed with the club when it was relegated to Serie B in 2006.',
+    ],
+  },
+
+  {
+    slug: 'juventus-nike-0304',
+    name: 'Juventus x Nike 03/04',
+    club: 'Juventus',
+    brand: 'Nike',
+    season: '2003/04',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/juventus-nike-0304-front.webp'],
+    story: [
+      'Juventus’s black and white striped Nike home shirt with Fastweb across the chest and the Scudetto badge for the 2002/03 Serie A title.',
+    ],
+  },
+
+  {
+    // CHECK: Confirm the season and which player the number 9 belongs to from the tag or seller notes.
+    slug: 'argentina-reebok-1999',
+    name: 'Argentina x Reebok 99',
+    club: 'Argentina',
+    brand: 'Reebok',
+    season: '1999',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/argentina-reebok-1999-front.webp'],
+    story: [
+      'Argentina’s navy Reebok away shirt from 1999 with a sky blue chest band, the AFA crest and the number 9 on the chest.',
+    ],
+  },
+
+  {
+    // CHECK: Season matches sellers’ listings for the 2004/05 navy away, but check the tag.
+    slug: 'argentina-adidas-0405-crespo',
+    name: 'Argentina x Adidas 04/05 Crespo 9',
+    club: 'Argentina',
+    brand: 'Adidas',
+    season: '2004/05',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/argentina-adidas-0405-crespo-front.webp'],
+    story: [
+      'Argentina’s navy Adidas away shirt from 2004/05 with sky blue trim, printed Crespo 9 on the back.',
+    ],
+  },
+
+  {
+    // CHECK: Season is unclear: sellers list a green Roma third as both 2003/04 and 2004/05. Check the tag.
+    slug: 'roma-diadora-totti-10',
+    name: 'Roma x Diadora Totti 10',
+    club: 'Roma',
+    brand: 'Diadora',
+    season: '2003/05',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/roma-diadora-totti-10-front.webp', '/shirts/roma-diadora-totti-10-back.webp'],
+    story: [
+      'Roma’s green long-sleeved Diadora shirt with Mazda across the chest, printed Totti 10 on the back.',
+      'Francesco Totti played his whole senior career at Roma, retiring in 2017.',
+    ],
+  },
+
+  {
+    slug: 'england-umbro-2004-rooney',
+    name: 'England x Umbro 04 Rooney 9',
+    club: 'England',
+    brand: 'Umbro',
+    season: '2004',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/england-umbro-2004-rooney-front.webp', '/shirts/england-umbro-2004-rooney-back.webp'],
+    story: [
+      'England’s white long-sleeved Umbro home shirt from Euro 2004, with the tournament and Fair Play badges on the sleeves and Rooney 9 on the back.',
+      'Wayne Rooney scored four goals at the tournament aged 18, before being injured against Portugal, where England went out on penalties in the quarter-final.',
+    ],
+  },
+
+  {
+    slug: 'argentina-adidas-2006-messi',
+    name: 'Argentina x Adidas 06 Messi 19',
+    club: 'Argentina',
+    brand: 'Adidas',
+    season: '2006',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/argentina-adidas-2006-messi-front.webp'],
+    story: [
+      'Argentina’s navy Adidas away shirt from the 2006 World Cup in Germany, with the number 19 on the chest.',
+      '19 was Lionel Messi’s number at his first World Cup, where he scored against Serbia and Montenegro in a 6–0 win aged 18. Argentina lost to Germany on penalties in the quarter-final.',
+    ],
+  },
+
+  {
+    slug: 'brazil-nike-1998-ronaldo',
+    name: 'Brazil x Nike 98 Away Ronaldo 9',
+    club: 'Brazil',
+    brand: 'Nike',
+    season: '1998',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/brazil-nike-1998-ronaldo-front.webp', '/shirts/brazil-nike-1998-ronaldo-back.webp'],
+    story: [
+      'Brazil’s blue Nike away shirt from the 1998 World Cup, with the number 9 on the chest and Ronaldo 9 on the back.',
+      'Ronaldo won the Golden Ball as the tournament’s best player, and Brazil lost 3–0 to hosts France in the final in Paris.',
+    ],
+  },
+
+  {
+    slug: 'liverpool-reebok-0405-istanbul',
+    name: 'Liverpool x Reebok 04/05 Istanbul Final Gerrard 8',
+    club: 'Liverpool',
+    brand: 'Reebok',
+    season: '2004/05',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/liverpool-reebok-0405-istanbul-front.webp', '/shirts/liverpool-reebok-0405-istanbul-back.webp'],
+    story: [
+      'Liverpool’s red Reebok home shirt with Carlsberg on the chest, in the special Champions League final edition embroidered “The Final Istanbul 2005”, printed Gerrard 8 on the back.',
+      'In Istanbul, Liverpool came back from 3–0 down to AC Milan at half-time to draw 3–3 and win on penalties, led by captain Steven Gerrard.',
+    ],
+  },
+
+  {
+    // CHECK: Confirm this is the 2022 home shirt and not a replica design.
+    slug: 'senegal-puma-2022-mane',
+    name: 'Senegal x Puma 2022 Mané 10',
+    club: 'Senegal',
+    brand: 'Puma',
+    season: '2022',
+    collab: null,
+    size: null,        // TODO: add the size
+    price: null,       // TODO: add the price (number, no R)
+    available: true,
+    images: ['/shirts/senegal-puma-2022-mane-front.webp', '/shirts/senegal-puma-2022-mane-back.webp'],
+    story: [
+      'Senegal’s white Puma shirt from 2022 with the colourful central stripe and the Africa Cup of Nations champions badge on the sleeve, printed Mané 10 on the back.',
+      'Senegal won the Africa Cup of Nations in February 2022, with Sadio Mané scoring the winning penalty in the shootout against Egypt. He then missed that year’s World Cup through injury.',
+    ],
+  },
 ];
 
 // Collab stories that don't have a shirt in the shop yet.

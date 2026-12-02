@@ -31,7 +31,7 @@ export default async function ShirtPage({ params }) {
     ['Club', p.club],
     ['Kit maker', p.brand],
     ['Season', p.season],
-    ['Size', p.size],
+    ...(p.size ? [['Size', p.size]] : []),
     ...(p.collab ? [['Collab', p.collab]] : []),
   ];
 
@@ -92,7 +92,7 @@ export default async function ShirtPage({ params }) {
       <div className="buy-bar">
         <div>
           <strong>{formatPrice(p.price)}</strong>
-          <span>{p.available ? 'Size ' + p.size : 'Sold'}</span>
+          <span>{p.available ? (p.size ? 'Size ' + p.size : 'Ask for size') : 'Sold'}</span>
         </div>
         <a href={buyLink(p)} className="btn btn-green" target="_blank" rel="noopener noreferrer">
           <i className="ri-whatsapp-line" aria-hidden="true" /> {p.available ? 'Buy on WhatsApp' : 'Ask about similar'}

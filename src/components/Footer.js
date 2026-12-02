@@ -34,7 +34,7 @@ export default function Footer() {
         <p>&copy; 2025 Football Nostalgia. All rights reserved.</p>
         <p>
           POWERED BY{' '}
-          <a href="https://bullasoft.vercel.app" className="credit">BULLASOFT.</a>
+          <a href="https://bullasoft-studio.vercel.app" className="credit">BULLASOFT.</a>
         </p>
       </div>
     </footer>
